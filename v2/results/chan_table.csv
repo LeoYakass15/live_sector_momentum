@@ -1,0 +1,9 @@
+,stocks per month,excess return next month,t-stat
+"Winners, good news",12.869,0.0033,1.1388
+"Winners, neutral news",5.1905,-0.0036,-0.7574
+"Winners, bad news",4.4524,0.0033,0.6709
+"Winners, no news",12.881,-0.0046,-1.5004
+"Losers, good news",7.881,0.001,0.2137
+"Losers, neutral news",5.5714,-0.0105,-2.2708
+"Losers, bad news",8.8571,-0.0018,-0.3223
+"Losers, no news",12.1786,0.0054,0.917

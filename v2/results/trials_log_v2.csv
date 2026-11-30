@@ -1,0 +1,9 @@
+book,reader,window_months,sharpe_2010_2016
+Confirmed by news (V2),finbert,1,-0.056
+Contradicted by news,finbert,1,-0.186
+No news,finbert,1,-0.547
+Confirmed by news (V2),finbert,3,-0.013
+Confirmed by news (V2),lm,1,0.053
+Confirmed by news (V2),lm,3,0.062
+Plain momentum,-,1,-0.252
+Sector version,finbert,1,-0.646

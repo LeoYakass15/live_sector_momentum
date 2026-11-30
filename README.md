@@ -163,6 +163,12 @@ a t-stat means nothing. The real question is whether the live P&L stays inside t
 
 **Latest week and full history:** [LIVE.md](LIVE.md).
 
+## 9. V2: the same idea on stocks, filtered by AI news
+
+[v2/](v2/README.md) trades S&P 500 stock momentum only when the news agrees: an LLM (Claude
+Haiku) reads the headlines live, FinBERT reads 317,000 headlines in the 2010-2020 backtest.
+It runs live next to V1 from 28 December 2026, with its own frozen rules.
+
 ## How to run
 
 ```
@@ -171,10 +177,3 @@ python scripts/download_etfs.py   # once: ETF prices from Yahoo
 python backtest.py                # backtest, statistics and charts in results/
 python live.py positions          # after the last Friday of the month: next positions
 python live.py week               # every weekend: P&L of the week
-```
-
-References: Moskowitz and Grinblatt (1999), *Do Industries Explain Momentum?* Jegadeesh and
-Titman (1993). Barroso and Santa-Clara (2015), *Momentum Has Its Moments*. Daniel and
-Moskowitz (2016), *Momentum Crashes*. Bailey and Lopez de Prado (2014), *The Deflated Sharpe
-Ratio*. Harvey, Liu and Zhu (2016). McLean and Pontiff (2016), *Does Academic Research
-Destroy Stock Return Predictability?*
