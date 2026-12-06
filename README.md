@@ -142,13 +142,12 @@ investors.
 
 | Since launch (27 Nov 2026) | |
 |---|---|
-| Weeks | 0 |
-| Cumulative P&L | - |
-| NAV (start 1,000,000 USD) | - |
-| Worst week | - |
+| Weeks | 1 |
+| Cumulative P&L | +0.20% (+2,007 USD) |
+| NAV (start 1,000,000 USD) | 1,002,007 |
+| Worst week | +0.20% (4 Dec) |
 
-**Status (28 November 2026):** the book is live since the close of Friday 27 November.
-The first weekly P&L comes on 5 December.
+**Status (4 December 2026):** week 1 is done: +0.20%. Energy carried the long leg, utilities cost the short leg. Next rebalance at the close of Thursday 24 December.
 
 | | Long | Short |
 |---|---|---|
@@ -177,3 +176,10 @@ python scripts/download_etfs.py   # once: ETF prices from Yahoo
 python backtest.py                # backtest, statistics and charts in results/
 python live.py positions          # after the last Friday of the month: next positions
 python live.py week               # every weekend: P&L of the week
+```
+
+References: Moskowitz and Grinblatt (1999), *Do Industries Explain Momentum?* Jegadeesh and
+Titman (1993). Barroso and Santa-Clara (2015), *Momentum Has Its Moments*. Daniel and
+Moskowitz (2016), *Momentum Crashes*. Bailey and Lopez de Prado (2014), *The Deflated Sharpe
+Ratio*. Harvey, Liu and Zhu (2016). McLean and Pontiff (2016), *Does Academic Research
+Destroy Stock Return Predictability?*

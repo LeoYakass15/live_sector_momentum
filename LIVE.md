@@ -6,7 +6,30 @@ once a month, on the last Friday. The newest entry is on top.
 
 | Week ending | Week | Since launch | NAV (USD) | Comment |
 |---|---|---|---|---|
-| | | | | |
+| 4 Dec 2026 | +0.20% | +0.20% | 1,002,007 | Energy rebounds, utilities hurt the short leg |
+
+---
+
+## Week 1, ending Friday 4 December 2026
+
+| ETF | Sector | Position | Notional (USD) | Week return | P&L (USD) |
+|---|---|---|---|---|---|
+| XLK | Technology | Long | +333,300 | +0.41% | +1,374 |
+| XLE | Energy | Long | +333,300 | +2.01% | +6,702 |
+| XLB | Materials | Long | +333,300 | +0.84% | +2,812 |
+| XLY | Consumer Discretionary | Short | -333,300 | -0.02% | +56 |
+| XLU | Utilities | Short | -333,300 | +1.55% | -5,183 |
+| XLC | Communication | Short | -333,300 | +0.51% | -1,705 |
+
+Long leg +10,888 USD, short leg -6,833 USD, costs -2,048 USD (entry trade 2,000 USD plus one
+week of borrow).
+**Week: +0.20% (+2,007 USD). Since launch: +0.20%. NAV 1,002,007 USD.**
+
+A quiet first week after November's sell-off. Energy, the strongest name of the last year,
+bounced 2.0% and carried the long leg. All three longs were up. The shorts did not help:
+utilities rose 1.6%, the defensive trade of the week, and communication added 0.5%. Industrials
+(+3.1%), not in the book, led the market. The gain only covers the entry cost: one week means
+nothing, and the P&L sits well inside the backtest cone.
 
 ---
 
