@@ -162,7 +162,7 @@ a t-stat means nothing. The real question is whether the live P&L stays inside t
 
 **Latest week and full history:** [LIVE.md](LIVE.md).
 
-## 9. V2: the same idea on stocks, filtered by AI news
+## 8. V2: the same idea on stocks, filtered by AI news
 
 [v2/](v2/README.md) trades S&P 500 stock momentum only when the news agrees: an LLM (Claude
 Haiku) reads the headlines live, FinBERT reads 317,000 headlines in the 2010-2020 backtest.
